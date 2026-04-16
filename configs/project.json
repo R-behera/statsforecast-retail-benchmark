@@ -1,0 +1,116 @@
+{
+  "slug": "statsforecast-retail-benchmark",
+  "title": "StatsForecast Retail Benchmark",
+  "project_type": "analytics",
+  "domain": "Forecast Benchmarking",
+  "summary": "Build a retail forecast benchmark surface that compares statistical baselines, error stability, and operational decision fit.",
+  "tags": [
+    "statsforecast",
+    "forecasting",
+    "benchmark",
+    "retail"
+  ],
+  "accent": "#2c7dc8",
+  "secondary_accent": "#a95c2c",
+  "dashboard_metrics": [
+    {
+      "label": "North Star",
+      "value": "75",
+      "delta": "+7.1%"
+    },
+    {
+      "label": "Variance",
+      "value": "8%",
+      "delta": "-1.8%"
+    },
+    {
+      "label": "Decision Cycle",
+      "value": "2d",
+      "delta": "-0.5d"
+    }
+  ],
+  "sample_features": {
+    "current_conversion": 0.16,
+    "baseline_conversion": 0.12,
+    "volume": 2800,
+    "segment": "new_users"
+  },
+  "sample_metrics": {
+    "acquisition": 65.4,
+    "activation": 58.0,
+    "retention": 66.8,
+    "revenue": 116.8
+  },
+  "knowledge_base": [
+    "StatsForecast Retail Benchmark is positioned as a Forecast Benchmarking starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Build a retail forecast benchmark surface that compares statistical baselines, error stability, and operational decision fit.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on statsforecast, forecasting, benchmark, retail.",
+    "Source paper: StatsForecast",
+    "Official repo: https://github.com/Nixtla/statsforecast",
+    "Production differentiation focus: Translate upstream forecast benchmarking logic into stakeholder-ready dashboards, memos, and scenario controls.; Add reproducible docs, deployment-ready structure, and polished collateral for GitHub and LinkedIn.; Make the core decisions easier to interpret for product, finance, and operations partners."
+  ],
+  "research_key": "statsforecast-retail-benchmark",
+  "research_score": 9.62,
+  "paper_title": "StatsForecast",
+  "paper_url": "https://github.com/Nixtla/statsforecast",
+  "repo_url": "https://github.com/Nixtla/statsforecast",
+  "repo_org": "Nixtla",
+  "why_high_score": [
+    "Official or primary upstream repo with 4760 GitHub stars.",
+    "Active maintenance signal with recent push at 2026-04-15T20:21:57Z.",
+    "Lightning \u26a1\ufe0f fast forecasting with statistical and econometric models."
+  ],
+  "differentiation_hooks": [
+    "Translate upstream forecast benchmarking logic into stakeholder-ready dashboards, memos, and scenario controls.",
+    "Add reproducible docs, deployment-ready structure, and polished collateral for GitHub and LinkedIn.",
+    "Make the core decisions easier to interpret for product, finance, and operations partners."
+  ],
+  "app_archetype": "planner",
+  "ui_profile": {
+    "layout": "console",
+    "surface": "ink",
+    "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif",
+    "radius": 29,
+    "shadow": 63,
+    "eyebrow_style": "soft",
+    "module_columns": 3,
+    "hero_align": "split",
+    "headline_mode": "compact"
+  },
+  "app_modules": [
+    {
+      "label": "Scenario 01",
+      "title": "Forecast Input Studio",
+      "description": "Model a planning scenario from the primary business and operational levers.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Run Scenario",
+      "prefill": "{\n  \"features\": {\n    \"current_conversion\": 0.16,\n    \"baseline_conversion\": 0.12,\n    \"volume\": 2800,\n    \"segment\": \"new_users\"\n  }\n}",
+      "hint": "Forecast confidence and planning band will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Scenario 02",
+      "title": "Variance Explorer",
+      "description": "Explain how actual metrics differ from the expected planning baseline.",
+      "endpoint": "/analyze",
+      "input_mode": "json",
+      "cta": "Analyze Variance",
+      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 65.4,\n    \"activation\": 58.0,\n    \"retention\": 66.8,\n    \"revenue\": 116.8\n  },\n  \"baseline\": {\n    \"acquisition\": 60.17,\n    \"activation\": 53.36,\n    \"retention\": 61.46,\n    \"revenue\": 107.46\n  }\n}",
+      "hint": "Variance summary and largest movement will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Scenario 03",
+      "title": "Planning Memo",
+      "description": "Turn raw scenario inputs into a concise operational recommendation.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Draft Memo",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for StatsForecast Retail Benchmark.\",\n  \"features\": {\n    \"current_conversion\": 0.16,\n    \"baseline_conversion\": 0.12,\n    \"volume\": 2800,\n    \"segment\": \"new_users\"\n  },\n  \"metrics\": {\n    \"acquisition\": 65.4,\n    \"activation\": 58.0,\n    \"retention\": 66.8,\n    \"revenue\": 116.8\n  }\n}",
+      "hint": "Decision memo and next steps will appear here.",
+      "span": "normal"
+    }
+  ]
+}

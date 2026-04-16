@@ -1,0 +1,80 @@
+{
+  "upstream": {
+    "owner": "Nixtla",
+    "repo": "statsforecast",
+    "source_url": "https://github.com/Nixtla/statsforecast",
+    "local_path": "/Users/Rb/Documents/LLM based projects /sources/Nixtla__statsforecast",
+    "branch": "main",
+    "default_branch": "main",
+    "commit": "9d3b2a707314207d17c258718ed5531bad5e71bc",
+    "fork_requested": false,
+    "fork_result": ""
+  },
+  "audit": {
+    "file_count": 305,
+    "text_file_count": 174,
+    "top_suffixes": [
+      [
+        ".py",
+        102
+      ],
+      [
+        ".ipynb",
+        59
+      ],
+      [
+        ".md",
+        34
+      ],
+      [
+        "<none>",
+        26
+      ],
+      [
+        ".yml",
+        24
+      ],
+      [
+        ".png",
+        22
+      ],
+      [
+        ".cpp",
+        9
+      ],
+      [
+        ".yaml",
+        8
+      ]
+    ],
+    "style_counts": {
+      "other": 134,
+      "hidden": 15,
+      "PascalCase": 72,
+      "snake_case": 59,
+      "kebab-case": 24,
+      "camelCase": 1
+    },
+    "token_hits": {},
+    "findings": [
+      "No container packaging signal detected, which makes demos and deployment less portable.",
+      "Mixed filename conventions detected: PascalCase, kebab-case, snake_case.",
+      "Large files that may benefit from decomposition: python/statsforecast/arima.py (2367 lines), tests/test_models.py (2116 lines), python/statsforecast/core.py (1964 lines)."
+    ],
+    "strengths": [
+      "Repository has a top-level README.",
+      "Repository exposes a dedicated docs surface.",
+      "Repository appears to include a test surface.",
+      "Repository has GitHub Actions or another CI entry point."
+    ],
+    "largest_files": [
+      "python/statsforecast/arima.py (2367 lines)",
+      "tests/test_models.py (2116 lines)",
+      "python/statsforecast/core.py (1964 lines)"
+    ],
+    "has_tests": true,
+    "has_docs": true,
+    "has_ci": true,
+    "has_docker": false
+  }
+}
