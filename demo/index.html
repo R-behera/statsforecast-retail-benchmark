@@ -1,112 +1,37 @@
-
-        <!doctype html>
-        <html lang="en">
-        <head>
-          <meta charset="utf-8">
-          <meta name="viewport" content="width=device-width, initial-scale=1">
-          <title>StatsForecast Retail Benchmark</title>
-          <link rel="stylesheet" href="./styles.css">
-        </head>
-        <body class="surface-ink">
-          <div class="page layout-console eyebrow-soft headline-compact modules-3 hero-align-split">
-            <section class="hero">
-              <div class="panel hero-copy">
-                <span class="eyebrow" data-health>Planning Workspace</span>
-                <h1 id="project-title">StatsForecast Retail Benchmark</h1>
-                <p id="project-summary" class="lead">Build a retail forecast benchmark surface that compares statistical baselines, error stability, and operational decision fit.</p>
-                <ul id="project-tags" class="tag-list">
-                  <li>statsforecast</li><li>forecasting</li><li>benchmark</li><li>retail</li>
-                </ul>
-              </div>
-              <div class="panel hero-side">
-                <div class="metric-grid">
-                  <article class='card'><span>North Star</span><strong>75</strong><em>+7.1%</em></article>
-<article class='card'><span>Variance</span><strong>8%</strong><em>-1.8%</em></article>
-<article class='card'><span>Decision Cycle</span><strong>2d</strong><em>-0.5d</em></article>
-                </div>
-                <div class="mini-grid">
-                  <article class='mini-card'><span>Project Type</span><strong>ANALYTICS</strong></article><article class='mini-card'><span>Domain</span><strong>Forecast Benchmarking</strong></article><article class='mini-card'><span>Application</span><strong>Planning Workspace</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
-                </div>
-              </div>
-            </section>
-            <section class="app-grid">
-              <article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Scenario 01</span>
-            <h2>Forecast Input Studio</h2>
-            <p>Model a planning scenario from the primary business and operational levers.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;features&quot;: {
-    &quot;current_conversion&quot;: 0.16,
-    &quot;baseline_conversion&quot;: 0.12,
-    &quot;volume&quot;: 2800,
-    &quot;segment&quot;: &quot;new_users&quot;
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/score" data-input-mode="json">Run Scenario</button>
-          </div>
-          <pre class="js-output">Forecast confidence and planning band will appear here.</pre>
-        </article>
-<article class="panel module js-module span-wide">
-          <div class="module-header">
-            <span>Scenario 02</span>
-            <h2>Variance Explorer</h2>
-            <p>Explain how actual metrics differ from the expected planning baseline.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;metrics&quot;: {
-    &quot;acquisition&quot;: 65.4,
-    &quot;activation&quot;: 58.0,
-    &quot;retention&quot;: 66.8,
-    &quot;revenue&quot;: 116.8
-  },
-  &quot;baseline&quot;: {
-    &quot;acquisition&quot;: 60.17,
-    &quot;activation&quot;: 53.36,
-    &quot;retention&quot;: 61.46,
-    &quot;revenue&quot;: 107.46
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Analyze Variance</button>
-          </div>
-          <pre class="js-output">Variance summary and largest movement will appear here.</pre>
-        </article>
-<article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Scenario 03</span>
-            <h2>Planning Memo</h2>
-            <p>Turn raw scenario inputs into a concise operational recommendation.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;prompt&quot;: &quot;Recommend the next best action for StatsForecast Retail Benchmark.&quot;,
-  &quot;features&quot;: {
-    &quot;current_conversion&quot;: 0.16,
-    &quot;baseline_conversion&quot;: 0.12,
-    &quot;volume&quot;: 2800,
-    &quot;segment&quot;: &quot;new_users&quot;
-  },
-  &quot;metrics&quot;: {
-    &quot;acquisition&quot;: 65.4,
-    &quot;activation&quot;: 58.0,
-    &quot;retention&quot;: 66.8,
-    &quot;revenue&quot;: 116.8
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Draft Memo</button>
-          </div>
-          <pre class="js-output">Decision memo and next steps will appear here.</pre>
-        </article>
-            </section>
-            <footer class="footer">
-              <span>Forecast Benchmarking • ANALYTICS • Planning Workspace</span>
-              <span>statsforecast-retail-benchmark</span>
-            </footer>
-          </div>
-          <script id="bootstrap-data" type="application/json">{"project": {"slug": "statsforecast-retail-benchmark", "title": "StatsForecast Retail Benchmark", "project_type": "analytics", "domain": "Forecast Benchmarking", "summary": "Build a retail forecast benchmark surface that compares statistical baselines, error stability, and operational decision fit.", "tags": ["statsforecast", "forecasting", "benchmark", "retail"]}, "app_archetype": "planner", "ui_profile": {"layout": "console", "surface": "ink", "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif", "radius": 29, "shadow": 63, "eyebrow_style": "soft", "module_columns": 3, "hero_align": "split", "headline_mode": "compact"}, "app_modules": [{"label": "Scenario 01", "title": "Forecast Input Studio", "description": "Model a planning scenario from the primary business and operational levers.", "endpoint": "/score", "input_mode": "json", "cta": "Run Scenario", "prefill": "{\n  \"features\": {\n    \"current_conversion\": 0.16,\n    \"baseline_conversion\": 0.12,\n    \"volume\": 2800,\n    \"segment\": \"new_users\"\n  }\n}", "hint": "Forecast confidence and planning band will appear here.", "span": "normal"}, {"label": "Scenario 02", "title": "Variance Explorer", "description": "Explain how actual metrics differ from the expected planning baseline.", "endpoint": "/analyze", "input_mode": "json", "cta": "Analyze Variance", "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 65.4,\n    \"activation\": 58.0,\n    \"retention\": 66.8,\n    \"revenue\": 116.8\n  },\n  \"baseline\": {\n    \"acquisition\": 60.17,\n    \"activation\": 53.36,\n    \"retention\": 61.46,\n    \"revenue\": 107.46\n  }\n}", "hint": "Variance summary and largest movement will appear here.", "span": "wide"}, {"label": "Scenario 03", "title": "Planning Memo", "description": "Turn raw scenario inputs into a concise operational recommendation.", "endpoint": "/recommend", "input_mode": "json", "cta": "Draft Memo", "prefill": "{\n  \"prompt\": \"Recommend the next best action for StatsForecast Retail Benchmark.\",\n  \"features\": {\n    \"current_conversion\": 0.16,\n    \"baseline_conversion\": 0.12,\n    \"volume\": 2800,\n    \"segment\": \"new_users\"\n  },\n  \"metrics\": {\n    \"acquisition\": 65.4,\n    \"activation\": 58.0,\n    \"retention\": 66.8,\n    \"revenue\": 116.8\n  }\n}", "hint": "Decision memo and next steps will appear here.", "span": "normal"}], "sample_features": {"current_conversion": 0.16, "baseline_conversion": 0.12, "volume": 2800, "segment": "new_users"}, "sample_metrics": {"acquisition": 65.4, "activation": 58.0, "retention": 66.8, "revenue": 116.8}, "knowledge_base": ["StatsForecast Retail Benchmark is positioned as a Forecast Benchmarking starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Build a retail forecast benchmark surface that compares statistical baselines, error stability, and operational decision fit.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on statsforecast, forecasting, benchmark, retail.", "Source paper: StatsForecast", "Official repo: https://github.com/Nixtla/statsforecast", "Production differentiation focus: Translate upstream forecast benchmarking logic into stakeholder-ready dashboards, memos, and scenario controls.; Add reproducible docs, deployment-ready structure, and polished collateral for GitHub and LinkedIn.; Make the core decisions easier to interpret for product, finance, and operations partners."], "dashboard_metrics": [{"label": "North Star", "value": "75", "delta": "+7.1%"}, {"label": "Variance", "value": "8%", "delta": "-1.8%"}, {"label": "Decision Cycle", "value": "2d", "delta": "-0.5d"}]}</script>
-          <script src="./app.js"></script>
-        </body>
-        </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StatsForecast Retail Benchmark Landing</title>
+  <link rel="stylesheet" href="landing.css" />
+</head>
+<body>
+  <div class="scene" id="scene">
+    <div class="backdrop"></div>
+    <main class="deck">
+      <section class="hero-card glass">
+        <div>
+          <span class="eyebrow">Forecasting and planning</span>
+          <h1>StatsForecast Retail Benchmark</h1>
+          <p>Make planning models legible to the teams who act on the forecast.</p>
+        </div>
+        <nav class="cta-stack">
+          <a class="cta primary" href="https://r-behera.github.io/statsforecast-retail-benchmark/">GitHub Pages</a>
+          <a class="cta" href="https://github.com/R-behera/statsforecast-retail-benchmark">Repository</a>
+        </nav>
+      </section>
+      <section class="orbit-grid">
+        <div class="glass panel large">
+          <h2>Why it feels product-grade</h2>
+          <ul><li>Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.</li><li>3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.</li><li>App backend structured for local or container deployment without changing the product narrative.</li></ul>
+        </div>
+        <div id="cards" class="card-stack"></div>
+      </section>
+      <section class="metrics-row" id="metrics"></section>
+    </main>
+  </div>
+  <script>window.PROJECT_MANIFEST = {"slug": "statsforecast-retail-benchmark", "title": "StatsForecast Retail Benchmark", "summary": "![Demo Screenshot](demo/screenshot.png)", "domain": "Forecasting and planning", "audience": "operations planner", "promise": "Make planning models legible to the teams who act on the forecast.", "hero": ["Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.", "3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.", "App backend structured for local or container deployment without changing the product narrative."], "kpis": [{"label": "Workflow clarity", "value": "85%", "note": "Operator actions mapped to product stages"}, {"label": "Deployment posture", "value": "API + Docker", "note": "Local and containerized startup paths"}, {"label": "Presentation layer", "value": "3D Pages ready", "note": "Static GitHub landing page included"}], "stages": ["ingest", "validate", "analyze", "decide", "monitor"], "cards": [{"title": "Operator cockpit", "body": "One-screen surface for the operations planner to understand what matters first."}, {"title": "API contract", "body": "Structured endpoints for health, manifest, readiness, and showcase data."}, {"title": "Deployment path", "body": "Repository includes Docker, Compose, CI workflow, and a Pages-ready landing surface."}], "scene": "depth-columns", "theme": {"bg": "#0c0812", "surface": "#171022", "ink": "#f5f0ff", "muted": "#a99bc2", "accent": "#c38fff", "accent2": "#6cf0ff"}, "pages_url": "https://r-behera.github.io/statsforecast-retail-benchmark/", "api_examples": {"health": {"status": "ok", "project": "statsforecast-retail-benchmark"}, "readiness": {"api": "ready", "landing_page": "docs/index.html", "container": "Dockerfile present"}, "signals": [{"name": "Decision coverage", "status": "strong", "detail": "App and landing narrative aligned"}, {"name": "Operator context", "status": "strong", "detail": "Primary user anchored as operations planner"}, {"name": "Delivery path", "status": "ready", "detail": "Pages + containerized app scaffold generated"}]}};</script>
+  <script src="landing.js"></script>
+</body>
+</html>
